@@ -1,0 +1,6 @@
+{
+  "name": "مترجم و مبدل همه‌منظوره زیرنویس | Subtitle Translator & Converter",
+  "description": "سامانه هوشمند ترجمه، تولید زیرنویس از ویدیو خام، ساخت زیرنویس دوزبانه، پیش‌نمایش زنده، استایل‌بندی و تبدیل فرمت زیرنویس با هوش مصنوعی Gemini و بدون هزینه سرور.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
